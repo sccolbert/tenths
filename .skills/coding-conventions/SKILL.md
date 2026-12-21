@@ -5,6 +5,10 @@ description: Use when writing or reviewing TypeScript, changing Tenths workspace
 
 # Coding conventions
 
+Use modern TypeScript and React idioms. Target native syntax in current
+stable Chromium and verify browser behavior there. ESNext build settings
+preserve syntax, so check runtime support before relying on new APIs.
+
 Use npm workspaces and commit the root lockfile. Put app dependencies in
 apps/web and shared tools at the root. Run npm ci from the root, npm run dev
 for Vite, npm run typecheck for both workspaces and npm run build for static

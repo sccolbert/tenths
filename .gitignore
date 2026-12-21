@@ -3,3 +3,8 @@ dist/
 coverage/
 *.tsbuildinfo
 .DS_Store
+
+# Scratch files at the repository root only
+/*.pdf
+/*.png
+/*.html

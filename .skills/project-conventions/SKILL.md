@@ -5,6 +5,10 @@ description: Apply Tenths architecture, file lifecycle and planning decisions wh
 
 # Project conventions
 
+Target current stable Chromium only. Use modern browser features directly.
+Other browsers may work incidentally. Skip cross-browser testing, legacy
+builds, polyfills and workarounds whose only purpose is broader support.
+
 Ship a self-hostable static SPA suitable for Cloudflare. Ordinary work
 requires no backend, account, uploads or telemetry. Bundle dependencies
 locally. Plan for offline use. Manual work must remain useful without hardware.

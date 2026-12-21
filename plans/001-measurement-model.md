@@ -120,8 +120,8 @@ must recover the complete project.
 Use IndexedDB for working copies and crash recovery. Track the current
 revision and last file save or download separately. Indicate unsaved file
 changes, report failed autosaves and offer recovery before replacing a
-newer draft. Never assume a download was backed up. Support file input
-and download everywhere, with direct file saving where supported.
+newer draft. Use Chromium’s File System Access API for Open, Save and Save
+As. Preserve unsaved work if the picker is canceled or permission is denied.
 Keep IndexedDB behind a small storage interface. Start with one snapshot
 per project and test recovery, failed writes and competing tabs.
 
