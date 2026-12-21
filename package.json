@@ -1,0 +1,16 @@
+{
+  "name": "tenths",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  },
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "typecheck": "npm run typecheck --workspaces",
+    "build": "npm run typecheck && npm run build -w apps/web"
+  }
+}
